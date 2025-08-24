@@ -1,0 +1,435 @@
+[24-Aug-2025 07:24:49 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 07:24:49 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa konfigurasi database.
+[24-Aug-2025 07:24:49 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 07:25:09 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 07:25:09 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa konfigurasi database.
+[24-Aug-2025 07:25:09 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 07:25:20 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 07:25:20 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa konfigurasi database.
+[24-Aug-2025 07:25:20 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 07:25:29 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 07:25:29 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa konfigurasi database.
+[24-Aug-2025 07:25:29 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 07:31:26 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 07:31:26 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 07:31:47 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 07:31:47 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 07:31:47 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 07:36:13 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 07:36:13 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 07:36:13 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 07:36:21 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 07:36:21 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 07:36:21 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 07:40:31 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 07:40:31 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 07:40:31 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 07:44:21 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:44:21 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:44:28 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:44:28 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:44:30 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:44:30 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:44:32 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:44:32 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:44:41 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:55:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 07:55:41 Europe/Berlin] PHP Fatal error:  Uncaught Error: Class "AuthController" not found in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php:2
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\index.php(38): include()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\shared\navbar.php on line 2
+[24-Aug-2025 13:38:25 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 13:38:25 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 13:38:25 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:00:37 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:00:37 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:00:37 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:00:48 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:00:48 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:00:48 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:01:26 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:01:26 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:01:26 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:01:31 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:01:31 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:01:31 Europe/Berlin] Error creating AuthController in navbar: System error. Please try again later.
+[24-Aug-2025 14:35:31 Europe/Berlin] PHP Fatal error:  Uncaught Error: Undefined constant PDO::FETCH_ASSOBJ in C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php:140
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php on line 140
+[24-Aug-2025 14:36:19 Europe/Berlin] PHP Fatal error:  Uncaught Error: Undefined constant PDO::FETCH_ASSOBJ in C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php:140
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php on line 140
+[24-Aug-2025 14:36:37 Europe/Berlin] PHP Fatal error:  Uncaught Error: Undefined constant PDO::FETCH_ASSOBJ in C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php:140
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php on line 140
+[24-Aug-2025 14:42:45 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away in C:\xampp\htdocs\pengaduan_warga\models\Complaint.php:101
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\models\Complaint.php(101): PDOStatement->execute()
+#1 C:\xampp\htdocs\pengaduan_warga\controllers\AdminController.php(30): Complaint->updateStatus()
+#2 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(12): AdminController->updateComplaintStatus('6', 'Diproses')
+#3 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\models\Complaint.php on line 101
+[24-Aug-2025 14:42:45 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2006] MySQL server has gone away
+[24-Aug-2025 14:42:45 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:42:45 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:43:18 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:43:18 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:43:18 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:43:32 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:43:32 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:43:32 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:43:41 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:43:41 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:43:41 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:43:46 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:43:46 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:43:46 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:44:03 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:44:03 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:44:03 Europe/Berlin] Error creating AuthController in navbar: System error. Please try again later.
+[24-Aug-2025 14:44:13 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 14:44:13 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 14:44:13 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 14:55:40 Europe/Berlin] PHP Warning:  require_once(C:\xampp\htdocs\pengaduan_warga\controllers/../../config.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\controllers\AdminController.php on line 7
+[24-Aug-2025 14:55:40 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\pengaduan_warga\controllers/../../config.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\controllers\AdminController.php:7
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\dashboard.php(3): require_once()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AdminController.php on line 7
+[24-Aug-2025 15:05:57 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away in C:\xampp\htdocs\pengaduan_warga\models\Complaint.php:101
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\models\Complaint.php(101): PDOStatement->execute()
+#1 C:\xampp\htdocs\pengaduan_warga\controllers\AdminController.php(30): Complaint->updateStatus()
+#2 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(12): AdminController->updateComplaintStatus('6', 'Selesai')
+#3 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\models\Complaint.php on line 101
+[24-Aug-2025 15:14:18 Europe/Berlin] Error in updateStatus: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away
+[24-Aug-2025 15:14:44 Europe/Berlin] Error in updateStatus: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away
+[24-Aug-2025 15:14:48 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:14:48 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:14:48 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:15:02 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:15:02 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:15:02 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:15:26 Europe/Berlin] Error in updateStatus: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away
+[24-Aug-2025 15:15:30 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:15:30 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:15:30 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:15:34 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:15:34 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:15:34 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:15:38 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:15:38 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:15:38 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:15:42 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:15:42 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:15:42 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:18:16 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:18:16 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:18:16 Europe/Berlin] Error creating AuthController in navbar: System error. Please try again later.
+[24-Aug-2025 15:18:20 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:18:20 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:18:20 Europe/Berlin] Error creating AuthController in navbar: System error. Please try again later.
+[24-Aug-2025 15:18:24 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:18:24 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:18:24 Europe/Berlin] Error creating AuthController in navbar: System error. Please try again later.
+[24-Aug-2025 15:18:28 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:18:28 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:18:28 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:19:44 Europe/Berlin] Error in updateStatus: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away
+[24-Aug-2025 15:19:44 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2006] MySQL server has gone away
+[24-Aug-2025 15:19:44 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:19:44 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:25:53 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:25:53 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:25:57 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:25:57 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar? in C:\xampp\htdocs\pengaduan_warga\models\Database.php:38
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\controllers\AdminController.php(16): Database->getConnection()
+#1 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(8): AdminController->__construct()
+#2 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\models\Database.php on line 38
+[24-Aug-2025 15:26:15 Europe/Berlin] Error in updateStatus: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away
+[24-Aug-2025 15:26:19 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:26:19 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:26:23 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:26:23 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar? in C:\xampp\htdocs\pengaduan_warga\models\Database.php:38
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\controllers\AdminController.php(16): Database->getConnection()
+#1 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(8): AdminController->__construct()
+#2 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\models\Database.php on line 38
+[24-Aug-2025 15:27:01 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:27:01 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:27:01 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:27:06 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:27:06 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:27:06 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[24-Aug-2025 15:27:14 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[24-Aug-2025 15:27:14 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[24-Aug-2025 15:27:14 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
