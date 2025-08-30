@@ -30,9 +30,11 @@ class UserController {
                 $params[':status'] = $status;
             }
             
-            $query = "SELECT c.*, cat.name as category_name 
+            $query = "SELECT c.*, cat.name as category_name, u.name as user_name, r.response
                      FROM complaints c 
                      LEFT JOIN categories cat ON c.category_id = cat.id 
+                     LEFT JOIN users u ON c.user_id = u.id
+                     LEFT JOIN responses r ON c.id = r.complaint_id
                      {$where_clause} 
                      ORDER BY c.created_at DESC";
             

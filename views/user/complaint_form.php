@@ -33,6 +33,9 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
     if (empty($title) || empty($description) || empty($category_id) || empty($address)) {
         $error = true;
         $error_message = "Semua field wajib diisi!";
+    } else if (strlen($description) < 20) {
+        $error = true;
+        $error_message = "Deskripsi pengaduan minimal 20 karakter. Silakan jelaskan lebih detail.";
     } else {
         if($userController->createComplaint($_SESSION['user_id'], $title, $description, $category_id, $address)) {
             $success = true;
@@ -81,7 +84,7 @@ include __DIR__ . '/../shared/navbar.php';
                             <label for="description" class="form-label">Isi Laporan <span class="text-danger">*</span></label>
                             <textarea class="form-control" id="description" name="description" rows="5" required
                                       placeholder="Jelaskan secara detail keluhan atau masalah yang Anda alami"><?php echo isset($_POST['description']) ? htmlspecialchars($_POST['description']) : ''; ?></textarea>
-                            <div class="form-text">Minimal 15 karakter</div>
+                            <div class="form-text">Minimal 20 karakter</div>
                         </div>
                         
                         <div class="row">
@@ -114,12 +117,6 @@ include __DIR__ . '/../shared/navbar.php';
                             </div>
                         </div>
                         
-                        <div class="mb-3">
-                            <label class="form-label">Upload Bukti (Opsional)</label>
-                            <input type="file" class="form-control" accept="image/*,.pdf,.doc,.docx">
-                            <div class="form-text">Format yang didukung: JPG, PNG, PDF, DOC (Maks. 2MB)</div>
-                        </div>
-                        
                         <div class="d-grid gap-2 d-md-flex justify-content-md-end">
                             <a href="dashboard.php" class="btn btn-secondary me-md-2">
                                 <i class="fas fa-arrow-left me-2"></i>Kembali
@@ -148,11 +145,11 @@ include __DIR__ . '/../shared/navbar.php';
                         </li>
                         <li class="list-group-item">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Sertakan bukti pendukung</strong> - Foto atau dokumen dapat mempercepat penanganan
+                            <strong>Pilih kategori yang tepat</strong> - Memudahkan pengurus untuk menangani pengaduan
                         </li>
                         <li class="list-group-item">
                             <i class="fas fa-check text-success me-2"></i>
-                            <strong>Pilih kategori yang tepat</strong> - Memudahkan pengurus untuk menangani pengaduan
+                            <strong>Pastikan alamat jelas</strong> - Cantumkan RT/RW dan landmark jika perlu
                         </li>
                     </ul>
                 </div>

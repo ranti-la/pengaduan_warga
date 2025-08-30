@@ -111,9 +111,6 @@ if (session_status() === PHP_SESSION_NONE) {
                 <?php if($authController->isLoggedIn()): ?>
                     <?php if($authController->isAdmin()): ?>
                         <li class="nav-item">
-                            <a class="nav-link" href="/pengaduan_warga/views/admin/dashboard.php">Dashboard</a>
-                        </li>
-                        <li class="nav-item">
                             <a class="nav-link" href="/pengaduan_warga/views/admin/complaints.php">Kelola Pengaduan</a>
                         </li>
                         <li class="nav-item">
@@ -137,8 +134,11 @@ if (session_status() === PHP_SESSION_NONE) {
             </ul>
             <ul class="navbar-nav">
                 <?php if($authController->isLoggedIn()): ?>
+                    <!-- PROFIL diarahkan sesuai role -->
                     <li class="nav-item">
-                        <a class="nav-link" href="/pengaduan_warga/views/user/profile.php">
+                        <a class="nav-link" href="<?php echo $authController->isAdmin() 
+                            ? '/pengaduan_warga/views/admin/profile.php' 
+                            : '/pengaduan_warga/views/user/profile.php'; ?>">
                             <i class="fas fa-user me-1"></i>Profil
                         </a>
                     </li>

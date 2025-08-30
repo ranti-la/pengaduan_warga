@@ -18,23 +18,33 @@ class Complaint {
     }
 
     public function create() {
+        // Set default status if not provided
+        if ($this->status === null) {
+            $this->status = 'Menunggu';
+        }
+
         $query = "INSERT INTO " . $this->table_name . " 
-                SET user_id=:user_id, title=:title, description=:description, 
-                    category_id=:category_id, address=:address";
-        
+                SET title=:title, description=:description, address=:address, 
+                    category_id=:category_id, user_id=:user_id, status=:status, 
+                    created_at=NOW(), updated_at=NOW()";
+
         $stmt = $this->conn->prepare($query);
         
-        $this->user_id = htmlspecialchars(strip_tags($this->user_id));
+        // Sanitize inputs
         $this->title = htmlspecialchars(strip_tags($this->title));
         $this->description = htmlspecialchars(strip_tags($this->description));
-        $this->category_id = htmlspecialchars(strip_tags($this->category_id));
         $this->address = htmlspecialchars(strip_tags($this->address));
+        $this->category_id = htmlspecialchars(strip_tags($this->category_id));
+        $this->user_id = htmlspecialchars(strip_tags($this->user_id));
+        $this->status = htmlspecialchars(strip_tags($this->status));
         
-        $stmt->bindParam(":user_id", $this->user_id);
+        // Bind parameters
         $stmt->bindParam(":title", $this->title);
         $stmt->bindParam(":description", $this->description);
-        $stmt->bindParam(":category_id", $this->category_id);
         $stmt->bindParam(":address", $this->address);
+        $stmt->bindParam(":category_id", $this->category_id);
+        $stmt->bindParam(":user_id", $this->user_id);
+        $stmt->bindParam(":status", $this->status);
         
         if($stmt->execute()) {
             return true;
@@ -87,8 +97,8 @@ class Complaint {
 
     public function updateStatus() {
         $query = "UPDATE " . $this->table_name . " 
-                SET status = :status 
-                WHERE id = :id";
+                SET status=:status, updated_at=NOW() 
+                WHERE id=:id";
         
         $stmt = $this->conn->prepare($query);
         

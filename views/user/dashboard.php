@@ -19,37 +19,30 @@ if ($authController->isAdmin()) {
 $userController = new UserController();
 $userId = $_SESSION['user_id'];
 
-// Ambil data pengaduan pengguna dengan error handling
-$complaints = $userController->getComplaints($userId);
-$totalComplaints = 0;
-$waitingCount = 0;
-$processCount = 0;
-$completedCount = 0;
-
-if ($complaints !== false) {
-    $totalComplaints = $complaints->rowCount();
-    
-    // Reset pointer untuk iterasi ulang
-    $complaints->execute();
-    while ($complaint = $complaints->fetch(PDO::FETCH_ASSOC)) {
-        switch ($complaint['status']) {
-            case 'Menunggu':
-                $waitingCount++;
-                break;
-            case 'Diproses':
-                $processCount++;
-                break;
-            case 'Selesai':
-                $completedCount++;
-                break;
-        }
-    }
+// Ambil statistik pengaduan dengan error handling
+$complaintStats = $userController->getComplaintStats($userId);
+if ($complaintStats === false) {
+    // Jika gagal mengambil statistik, set nilai default
+    $totalComplaints = 0;
+    $waitingCount = 0;
+    $processCount = 0;
+    $completedCount = 0;
+} else {
+    $totalComplaints = $complaintStats['total'] ?? 0;
+    $waitingCount = $complaintStats['menunggu'] ?? 0;
+    $processCount = $complaintStats['diproses'] ?? 0;
+    $completedCount = $complaintStats['selesai'] ?? 0;
 }
 
 // Ambil 5 pengaduan terbaru untuk ditampilkan dengan error handling
 $recentComplaints = $userController->getComplaints($userId);
+$hasRecentComplaints = false;
+$recentComplaintsData = [];
+
 if ($recentComplaints !== false) {
     $recentComplaints->execute();
+    $recentComplaintsData = $recentComplaints->fetchAll(PDO::FETCH_ASSOC);
+    $hasRecentComplaints = count($recentComplaintsData) > 0;
 }
 
 // Include header dengan path yang benar
@@ -68,7 +61,7 @@ include __DIR__ . '/../shared/navbar.php';
 
     <!-- Statistik Ringkas -->
     <div class="row mb-4">
-        <div class="col-md-4">
+        <div class="col-md-3">
             <div class="card stat-card bg-primary text-white">
                 <div class="card-body">
                     <div class="d-flex align-items-center">
@@ -83,7 +76,7 @@ include __DIR__ . '/../shared/navbar.php';
                 </div>
             </div>
         </div>
-        <div class="col-md-4">
+        <div class="col-md-3">
             <div class="card stat-card bg-warning text-dark">
                 <div class="card-body">
                     <div class="d-flex align-items-center">
@@ -98,7 +91,22 @@ include __DIR__ . '/../shared/navbar.php';
                 </div>
             </div>
         </div>
-        <div class="col-md-4">
+        <div class="col-md-3">
+            <div class="card stat-card bg-info text-white">
+                <div class="card-body">
+                    <div class="d-flex align-items-center">
+                        <div class="flex-grow-1">
+                            <h5 class="card-title">Diproses</h5>
+                            <h2 class="card-text"><?php echo $processCount; ?></h2>
+                        </div>
+                        <div class="flex-shrink-0">
+                            <i class="fas fa-cogs fa-3x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
             <div class="card stat-card bg-success text-white">
                 <div class="card-body">
                     <div class="d-flex align-items-center">
@@ -122,7 +130,7 @@ include __DIR__ . '/../shared/navbar.php';
             <a href="complaint_status.php" class="btn btn-sm btn-outline-primary">Lihat Semua</a>
         </div>
         <div class="card-body">
-            <?php if ($recentComplaints !== false && $recentComplaints->rowCount() > 0): ?>
+            <?php if ($hasRecentComplaints): ?>
                 <div class="table-responsive">
                     <table class="table table-hover">
                         <thead>
@@ -131,127 +139,87 @@ include __DIR__ . '/../shared/navbar.php';
                                 <th>Judul</th>
                                 <th>Kategori</th>
                                 <th>Status</th>
-                                <th>Aksi</th>
                             </tr>
                         </thead>
                         <tbody>
                             <?php 
                             $count = 0;
-                            // Reset pointer untuk iterasi
-                            $recentComplaints->execute();
-                            while ($complaint = $recentComplaints->fetch(PDO::FETCH_ASSOC) && $count < 5): 
+                            foreach ($recentComplaintsData as $complaint): 
+                                if ($count >= 5) break;
                                 $count++;
                                 
-                                // Validasi data sebelum digunakan
                                 $status_class = '';
-                                $created_at = isset($complaint['created_at']) ? $complaint['created_at'] : '';
-                                $title = isset($complaint['title']) ? $complaint['title'] : '';
-                                $category_name = isset($complaint['category_name']) ? $complaint['category_name'] : '';
-                                $status = isset($complaint['status']) ? $complaint['status'] : '';
-                                $complaint_id = isset($complaint['id']) ? $complaint['id'] : '';
-                                $description = isset($complaint['description']) ? $complaint['description'] : '';
-                                $address = isset($complaint['address']) ? $complaint['address'] : '';
-                                $updated_at = isset($complaint['updated_at']) ? $complaint['updated_at'] : '';
-                                
-                                switch ($status) {
+                                $status_icon = '';
+                                switch ($complaint['status'] ?? '') {
                                     case 'Menunggu': 
                                         $status_class = 'bg-warning text-dark'; 
+                                        $status_icon = 'fas fa-clock';
                                         break;
                                     case 'Diproses': 
                                         $status_class = 'bg-info text-white'; 
+                                        $status_icon = 'fas fa-cogs';
                                         break;
                                     case 'Selesai': 
                                         $status_class = 'bg-success text-white'; 
+                                        $status_icon = 'fas fa-check-circle';
                                         break;
                                     default:
                                         $status_class = 'bg-secondary text-white';
+                                        $status_icon = 'fas fa-question-circle';
                                         break;
+                                }
+                                
+                                // Validasi dan format tanggal
+                                $created_at = !empty($complaint['created_at']) ? $complaint['created_at'] : '';
+                                $formatted_date = '';
+                                $formatted_time = '';
+                                
+                                if (!empty($created_at)) {
+                                    try {
+                                        $date = new DateTime($created_at);
+                                        $formatted_date = $date->format('d M Y');
+                                        $formatted_time = $date->format('H:i');
+                                    } catch (Exception $e) {
+                                        $formatted_date = 'Tanggal invalid';
+                                        $formatted_time = '';
+                                    }
                                 }
                             ?>
                             <tr>
                                 <td>
-                                    <?php if (!empty($created_at)): ?>
-                                        <?php echo date('d M Y', strtotime($created_at)); ?>
+                                    <?php if (!empty($formatted_date)): ?>
+                                        <div class="small text-muted"><?php echo $formatted_date; ?></div>
+                                        <div class="small"><?php echo $formatted_time; ?></div>
                                     <?php else: ?>
                                         <span class="text-muted">-</span>
                                     <?php endif; ?>
                                 </td>
-                                <td><?php echo !empty($title) ? htmlspecialchars($title) : '<span class="text-muted">-</span>'; ?></td>
-                                <td><?php echo !empty($category_name) ? htmlspecialchars($category_name) : '<span class="text-muted">-</span>'; ?></td>
+                                <td>
+                                    <div class="fw-bold"><?php echo !empty($complaint['title']) ? htmlspecialchars($complaint['title']) : '<span class="text-muted">-</span>'; ?></div>
+                                    <div class="small text-muted"><?php echo !empty($complaint['description']) ? substr(htmlspecialchars($complaint['description']), 0, 50) . '...' : ''; ?></div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-secondary"><?php echo !empty($complaint['category_name']) ? htmlspecialchars($complaint['category_name']) : '<span class="text-muted">-</span>'; ?></span>
+                                </td>
                                 <td>
                                     <span class="badge <?php echo $status_class; ?>">
-                                        <?php echo !empty($status) ? $status : 'Tidak diketahui'; ?>
+                                        <i class="<?php echo $status_icon; ?> me-1"></i>
+                                        <?php echo !empty($complaint['status']) ? $complaint['status'] : 'Tidak diketahui'; ?>
                                     </span>
                                 </td>
-                                <td>
-                                    <?php if (!empty($complaint_id)): ?>
-                                        <button type="button" class="btn btn-sm btn-info" data-bs-toggle="modal" 
-                                                data-bs-target="#detailModal<?php echo $complaint_id; ?>">
-                                            <i class="fas fa-eye me-1"></i> Detail
-                                        </button>
-                                        
-                                        <!-- Modal Detail -->
-                                        <div class="modal fade" id="detailModal<?php echo $complaint_id; ?>" tabindex="-1">
-                                            <div class="modal-dialog modal-lg">
-                                                <div class="modal-content">
-                                                    <div class="modal-header">
-                                                        <h5 class="modal-title">Detail Pengaduan</h5>
-                                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-                                                    </div>
-                                                    <div class="modal-body">
-                                                        <div class="row mb-3">
-                                                            <div class="col-md-6">
-                                                                <p><strong>Judul:</strong> <?php echo !empty($title) ? htmlspecialchars($title) : '-'; ?></p>
-                                                                <p><strong>Kategori:</strong> <?php echo !empty($category_name) ? htmlspecialchars($category_name) : '-'; ?></p>
-                                                                <p><strong>Status:</strong> 
-                                                                    <span class="badge <?php echo $status_class; ?>">
-                                                                        <?php echo !empty($status) ? $status : 'Tidak diketahui'; ?>
-                                                                    </span>
-                                                                </p>
-                                                            </div>
-                                                            <div class="col-md-6">
-                                                                <p><strong>Tanggal Dibuat:</strong> 
-                                                                    <?php if (!empty($created_at)): ?>
-                                                                        <?php echo date('d M Y H:i', strtotime($created_at)); ?>
-                                                                    <?php else: ?>
-                                                                        <span class="text-muted">-</span>
-                                                                    <?php endif; ?>
-                                                                </p>
-                                                                <p><strong>Terakhir Diupdate:</strong> 
-                                                                    <?php if (!empty($updated_at)): ?>
-                                                                        <?php echo date('d M Y H:i', strtotime($updated_at)); ?>
-                                                                    <?php else: ?>
-                                                                        <span class="text-muted">-</span>
-                                                                    <?php endif; ?>
-                                                                </p>
-                                                            </div>
-                                                        </div>
-                                                        <p><strong>Alamat:</strong> <?php echo !empty($address) ? htmlspecialchars($address) : '-'; ?></p>
-                                                        <p><strong>Deskripsi:</strong></p>
-                                                        <div class="border p-3 bg-light rounded">
-                                                            <?php echo !empty($description) ? nl2br(htmlspecialchars($description)) : '<span class="text-muted">Tidak ada deskripsi</span>'; ?>
-                                                        </div>
-                                                    </div>
-                                                    <div class="modal-footer">
-                                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    <?php else: ?>
-                                        <span class="text-muted">-</span>
-                                    <?php endif; ?>
-                                </td>
                             </tr>
-                            <?php endwhile; ?>
+                            <?php endforeach; ?>
                         </tbody>
                     </table>
                 </div>
             <?php else: ?>
-                <div class="text-center py-4">
+                <div class="text-center py-5">
                     <i class="fas fa-clipboard-list fa-4x text-muted mb-3"></i>
-                    <p class="text-muted">Belum ada pengaduan yang diajukan.</p>
-                    <a href="complaint_form.php" class="btn btn-primary">Ajukan Pengaduan Pertama Anda</a>
+                    <h5 class="text-muted">Belum ada pengaduan</h5>
+                    <p class="text-muted">Anda belum mengajukan pengaduan apapun.</p>
+                    <a href="complaint_form.php" class="btn btn-primary mt-2">
+                        <i class="fas fa-plus-circle me-2"></i>Ajukan Pengaduan Pertama
+                    </a>
                 </div>
             <?php endif; ?>
         </div>
@@ -330,6 +298,22 @@ include __DIR__ . '/../shared/navbar.php';
     font-size: 0.85em;
     padding: 0.5em 0.8em;
 }
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
 </style>
+
+<script>
+// Auto close alert setelah 5 detik
+setTimeout(function() {
+    var alerts = document.querySelectorAll('.alert');
+    alerts.forEach(function(alert) {
+        var bsAlert = new bootstrap.Alert(alert);
+        bsAlert.close();
+    });
+}, 5000);
+</script>
 
 <?php include __DIR__ . '/../shared/footer.php'; ?>

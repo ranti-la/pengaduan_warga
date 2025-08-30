@@ -433,3 +433,263 @@ Stack trace:
 #0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
 #1 {main}
   thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[25-Aug-2025 04:20:59 Europe/Berlin] PHP Warning:  include(C:\xampp\htdocs\pengaduan_warga\views\admin../shared/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 21
+[25-Aug-2025 04:20:59 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\pengaduan_warga\views\admin../shared/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 21
+[25-Aug-2025 04:20:59 Europe/Berlin] PHP Warning:  include(C:\xampp\htdocs\pengaduan_warga\views\admin../shared/navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 22
+[25-Aug-2025 04:20:59 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\pengaduan_warga\views\admin../shared/navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 22
+[25-Aug-2025 04:22:41 Europe/Berlin] PHP Warning:  include(C:\xampp\htdocs\pengaduan_warga\views\adminshared/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 21
+[25-Aug-2025 04:22:41 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\pengaduan_warga\views\adminshared/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 21
+[25-Aug-2025 04:22:41 Europe/Berlin] PHP Warning:  include(C:\xampp\htdocs\pengaduan_warga\views\adminshared/navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 22
+[25-Aug-2025 04:22:41 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\pengaduan_warga\views\adminshared/navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 22
+[25-Aug-2025 04:22:44 Europe/Berlin] PHP Warning:  include(C:\xampp\htdocs\pengaduan_warga\views\adminshared/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 21
+[25-Aug-2025 04:22:44 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\pengaduan_warga\views\adminshared/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 21
+[25-Aug-2025 04:22:44 Europe/Berlin] PHP Warning:  include(C:\xampp\htdocs\pengaduan_warga\views\adminshared/navbar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 22
+[25-Aug-2025 04:22:44 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\pengaduan_warga\views\adminshared/navbar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 22
+[25-Aug-2025 05:58:45 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::getComplaintById() in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php:23
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 23
+[25-Aug-2025 05:58:54 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::getComplaintById() in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php:23
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 23
+[25-Aug-2025 05:59:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::getComplaintById() in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php:23
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 23
+[25-Aug-2025 06:19:51 Europe/Berlin] PHP Warning:  include(C:\xampp\htdocs\pengaduan_warga\views\admin/../../views/admin/complaint_edit.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 47
+[25-Aug-2025 06:19:51 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\pengaduan_warga\views\admin/../../views/admin/complaint_edit.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 47
+[25-Aug-2025 06:29:11 Europe/Berlin] PHP Warning:  include(C:\xampp\htdocs\pengaduan_warga\views\admin/../../views/admin/complaint_edit.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 47
+[25-Aug-2025 06:29:11 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\pengaduan_warga\views\admin/../../views/admin/complaint_edit.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 47
+[25-Aug-2025 06:33:06 Europe/Berlin] PHP Warning:  include(C:\xampp\htdocs\pengaduan_warga\views\admin/../../views/admin/complaint_edit.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 47
+[25-Aug-2025 06:33:06 Europe/Berlin] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\pengaduan_warga\views\admin/../../views/admin/complaint_edit.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php on line 47
+[25-Aug-2025 06:42:56 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away in C:\xampp\htdocs\pengaduan_warga\models\Complaint.php:111
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\models\Complaint.php(111): PDOStatement->execute()
+#1 C:\xampp\htdocs\pengaduan_warga\controllers\AdminController.php(29): Complaint->updateStatus()
+#2 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(12): AdminController->updateComplaintStatus('10', 'Diproses')
+#3 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\models\Complaint.php on line 111
+[25-Aug-2025 06:43:00 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[25-Aug-2025 06:43:00 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[25-Aug-2025 06:43:00 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[25-Aug-2025 06:43:04 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[25-Aug-2025 06:43:04 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[25-Aug-2025 06:43:04 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[25-Aug-2025 06:43:08 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[25-Aug-2025 06:43:08 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[25-Aug-2025 06:43:08 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[25-Aug-2025 06:43:14 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[25-Aug-2025 06:43:14 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[25-Aug-2025 06:43:14 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(5): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[25-Aug-2025 07:14:44 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away in C:\xampp\htdocs\pengaduan_warga\models\Complaint.php:111
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\models\Complaint.php(111): PDOStatement->execute()
+#1 C:\xampp\htdocs\pengaduan_warga\controllers\AdminController.php(29): Complaint->updateStatus()
+#2 C:\xampp\htdocs\pengaduan_warga\views\admin\complaints.php(12): AdminController->updateComplaintStatus('10', 'Selesai')
+#3 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\models\Complaint.php on line 111
+[28-Aug-2025 06:25:44 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::deleteUser() in C:\xampp\htdocs\pengaduan_warga\views\admin\residents.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\admin\residents.php on line 14
+[28-Aug-2025 06:38:27 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::deleteUser() in C:\xampp\htdocs\pengaduan_warga\views\admin\residents.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\admin\residents.php on line 14
+[28-Aug-2025 07:06:58 Europe/Berlin] PHP Warning:  require_once(C:\xampp\htdocs\pengaduan_warga\views\admin/../../vendor/mpdf/mpdf/src/Mpdf.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\pengaduan_warga\views\admin\export.php on line 98
+[28-Aug-2025 07:06:58 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\xampp\htdocs\pengaduan_warga\views\admin/../../vendor/mpdf/mpdf/src/Mpdf.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\pengaduan_warga\views\admin\export.php:98
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\views\admin\export.php on line 98
+[28-Aug-2025 07:49:23 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 31
+[28-Aug-2025 07:49:23 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 34
+[28-Aug-2025 07:50:25 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 31
+[28-Aug-2025 07:50:25 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 34
+[28-Aug-2025 07:50:25 Europe/Berlin] Register error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'nik'
+[28-Aug-2025 07:51:34 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 31
+[28-Aug-2025 07:51:34 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 34
+[28-Aug-2025 07:51:34 Europe/Berlin] Register error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'nik'
+[28-Aug-2025 08:02:57 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 31
+[28-Aug-2025 08:02:57 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 34
+[28-Aug-2025 08:02:58 Europe/Berlin] Register error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'nik'
+[28-Aug-2025 08:33:46 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 31
+[28-Aug-2025 08:33:46 Europe/Berlin] PHP Deprecated:  strip_tags(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\models\User.php on line 34
+[28-Aug-2025 08:33:46 Europe/Berlin] Register error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '' for key 'nik'
+[29-Aug-2025 18:15:57 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp\htdocs\pengaduan_warga\register.php on line 239
+[29-Aug-2025 18:15:57 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\pengaduan_warga\register.php:239
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\register.php on line 239
+[29-Aug-2025 18:22:39 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp\htdocs\pengaduan_warga\register.php on line 37
+[29-Aug-2025 18:22:39 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\pengaduan_warga\register.php:37
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\register.php on line 37
+[29-Aug-2025 18:57:18 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp\htdocs\pengaduan_warga\register.php on line 65
+[29-Aug-2025 18:57:18 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\pengaduan_warga\register.php:65
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\register.php on line 65
+[29-Aug-2025 18:58:20 Europe/Berlin] PHP Warning:  Undefined variable $pdo in C:\xampp\htdocs\pengaduan_warga\register.php on line 65
+[29-Aug-2025 18:58:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in C:\xampp\htdocs\pengaduan_warga\register.php:65
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\register.php on line 65
+[29-Aug-2025 20:17:14 Europe/Berlin] Error creating complaint: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_name' in 'field list'
+[29-Aug-2025 20:17:21 Europe/Berlin] Error creating complaint: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_name' in 'field list'
+[29-Aug-2025 20:17:39 Europe/Berlin] Error creating complaint: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_name' in 'field list'
+[29-Aug-2025 20:18:11 Europe/Berlin] Error creating complaint: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_name' in 'field list'
+[29-Aug-2025 20:18:17 Europe/Berlin] Error creating complaint: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'file_name' in 'field list'
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 140
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 161
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 161
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 162
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 162
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 165
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 165
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 166
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 166
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 169
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 169
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 174
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 181
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 198
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 208
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 208
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 209
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 209
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 213
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 218
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 218
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 219
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 219
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 225
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 225
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 231
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 231
+[30-Aug-2025 02:39:21 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type bool in C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php on line 271
+[30-Aug-2025 03:54:09 Europe/Berlin] Error in getComplaints: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away
+[30-Aug-2025 03:54:13 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:54:13 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:54:13 Europe/Berlin] Error creating AuthController in navbar: System error. Please try again later.
+[30-Aug-2025 03:54:34 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:54:34 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:54:34 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[30-Aug-2025 03:54:41 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:54:41 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:54:41 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[30-Aug-2025 03:55:25 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:55:25 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:55:25 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[30-Aug-2025 03:55:56 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:55:56 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:55:56 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[30-Aug-2025 03:56:02 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:56:02 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:56:02 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[30-Aug-2025 03:58:28 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:58:28 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:58:28 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\views\user\dashboard.php(10): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[30-Aug-2025 03:58:45 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:58:45 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:58:45 Europe/Berlin] Error creating AuthController in navbar: System error. Please try again later.
+[30-Aug-2025 03:58:51 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:58:51 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:58:51 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error. Please try again later. in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:42
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 42
+[30-Aug-2025 03:59:20 Europe/Berlin] Database connection error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[30-Aug-2025 03:59:20 Europe/Berlin] AuthController construction error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar?
+[30-Aug-2025 03:59:20 Europe/Berlin] PHP Fatal error:  Uncaught Exception: System error: Tidak dapat terhubung ke database. Periksa:<br>
+                1. Apakah MySQL sedang berjalan?<br>
+                2. Apakah database 'pengaduan_warga' sudah dibuat?<br>
+                3. Apakah username dan password database benar? in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php:70
+Stack trace:
+#0 C:\xampp\htdocs\pengaduan_warga\login.php(4): AuthController->__construct()
+#1 {main}
+  thrown in C:\xampp\htdocs\pengaduan_warga\controllers\AuthController.php on line 70

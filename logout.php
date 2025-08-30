@@ -22,6 +22,6 @@ if (ini_get("session.use_cookies")) {
 session_destroy();
 
 // Redirect ke halaman login dengan path absolut
-header("Location: http://localhost/pengaduan_warga/views/user/login.php");
+header("Location: http://localhost/pengaduan_warga/");
 exit();
 ?>

@@ -7,14 +7,69 @@ $authController->redirectIfNotAdmin();
 
 $adminController = new AdminController();
 
-// Handle status update
+// Handle status update via GET
 if(isset($_GET['action']) && $_GET['action'] == 'update_status' && isset($_GET['id']) && isset($_GET['status'])) {
     $adminController->updateComplaintStatus($_GET['id'], $_GET['status']);
     header("Location: complaints.php");
     exit;
 }
 
-// Filter by status
+// Handle create complaint form submission
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['create_complaint'])) {
+    $title = $_POST['title'];
+    $description = $_POST['description'];
+    $address = $_POST['address'];
+    $category_id = $_POST['category_id'];
+    $user_id = !empty($_POST['user_id']) ? $_POST['user_id'] : null;
+    
+    if ($adminController->createComplaint($title, $description, $address, $category_id, $user_id)) {
+        $_SESSION['success_message'] = "Pengaduan berhasil dibuat";
+        header("Location: complaints.php");
+        exit();
+    } else {
+        $error = "Gagal membuat pengaduan";
+    }
+}
+
+// Tangani action yang diminta
+$action = $_GET['action'] ?? '';
+$id = $_GET['id'] ?? 0;
+
+if ($action === 'edit' && $id > 0) {
+    // Ambil data pengaduan berdasarkan ID
+    $complaint = $adminController->getComplaintById($id);
+    
+    if (!$complaint) {
+        // Redirect jika pengaduan tidak ditemukan
+        $_SESSION['error_message'] = "Pengaduan tidak ditemukan";
+        header("Location: complaints.php");
+        exit();
+    }
+    
+    // Proses form jika disubmit
+    if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+        $status = $_POST['status'];
+        $response = $_POST['response'];
+        
+        if ($adminController->updateComplaint($id, $status, $response)) {
+            $_SESSION['success_message'] = "Pengaduan berhasil diperbarui";
+            header("Location: complaints.php?action=edit&id=$id&success=updated");
+            exit();
+        } else {
+            $error = "Gagal mengupdate pengaduan";
+        }
+    }
+    
+    // Tampilkan form edit
+    include __DIR__ . '/complaint_edit.php';
+    exit();
+} elseif ($action === 'create') {
+    // Tampilkan form create
+    include __DIR__ . '/complaint_create.php';
+    exit();
+}
+
+// Filter by status (for the list view)
 $status_filter = isset($_GET['status']) ? $_GET['status'] : null;
 $complaints = $adminController->getComplaints($status_filter);
 
@@ -24,6 +79,27 @@ include __DIR__ . '/../shared/navbar.php';
 
 <div class="container-fluid mt-5">
     <h2>Kelola Pengaduan</h2>
+    
+    <?php if(isset($_SESSION['success_message'])): ?>
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        <?php echo $_SESSION['success_message']; unset($_SESSION['success_message']); ?>
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+    <?php endif; ?>
+    
+    <?php if(isset($_SESSION['error_message'])): ?>
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <?php echo $_SESSION['error_message']; unset($_SESSION['error_message']); ?>
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+    <?php endif; ?>
+    
+    <?php if(isset($error)): ?>
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <?php echo $error; ?>
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+    <?php endif; ?>
     
     <div class="card mt-4">
         <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
@@ -56,13 +132,15 @@ include __DIR__ . '/../shared/navbar.php';
                         </tr>
                     </thead>
                     <tbody>
-                        <?php while($complaint = $complaints->fetch(PDO::FETCH_ASSOC)): 
-                            $status_class = '';
-                            switch($complaint['status']) {
-                                case 'Menunggu': $status_class = 'bg-warning'; break;
-                                case 'Diproses': $status_class = 'bg-info'; break;
-                                case 'Selesai': $status_class = 'bg-success'; break;
-                            }
+                        <?php 
+                        if($complaints) {
+                            while($complaint = $complaints->fetch(PDO::FETCH_ASSOC)): 
+                                $status_class = '';
+                                switch($complaint['status']) {
+                                    case 'Menunggu': $status_class = 'bg-warning'; break;
+                                    case 'Diproses': $status_class = 'bg-info'; break;
+                                    case 'Selesai': $status_class = 'bg-success'; break;
+                                }
                         ?>
                         <tr>
                             <td><?php echo date('d M Y', strtotime($complaint['created_at'])); ?></td>
@@ -75,6 +153,10 @@ include __DIR__ . '/../shared/navbar.php';
                                     <button type="button" class="btn btn-sm btn-info" data-bs-toggle="modal" data-bs-target="#detailModal<?php echo $complaint['id']; ?>">
                                         Detail
                                     </button>
+                                    
+                                    <a href="complaints.php?action=edit&id=<?php echo $complaint['id']; ?>" class="btn btn-sm btn-warning">
+                                        Edit
+                                    </a>
                                     
                                     <div class="btn-group">
                                         <button type="button" class="btn btn-sm btn-primary dropdown-toggle" data-bs-toggle="dropdown">
@@ -113,16 +195,11 @@ include __DIR__ . '/../shared/navbar.php';
                                                 <p><strong>Deskripsi:</strong></p>
                                                 <p><?php echo $complaint['description']; ?></p>
                                                 
+                                                <?php if(!empty($complaint['response'])): ?>
                                                 <hr>
                                                 <h5>Tanggapan</h5>
-                                                <!-- Response form would go here -->
-                                                <form method="POST" action="add_response.php">
-                                                    <input type="hidden" name="complaint_id" value="<?php echo $complaint['id']; ?>">
-                                                    <div class="mb-3">
-                                                        <textarea class="form-control" name="response" rows="3" placeholder="Tulis tanggapan..."></textarea>
-                                                    </div>
-                                                    <button type="submit" class="btn btn-primary">Kirim Tanggapan</button>
-                                                </form>
+                                                <p><?php echo $complaint['response']; ?></p>
+                                                <?php endif; ?>
                                             </div>
                                             <div class="modal-footer">
                                                 <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
@@ -132,7 +209,12 @@ include __DIR__ . '/../shared/navbar.php';
                                 </div>
                             </td>
                         </tr>
-                        <?php endwhile; ?>
+                        <?php 
+                            endwhile;
+                        } else {
+                            echo '<tr><td colspan="6" class="text-center">Tidak ada pengaduan</td></tr>';
+                        }
+                        ?>
                     </tbody>
                 </table>
             </div>
